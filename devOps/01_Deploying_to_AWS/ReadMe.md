@@ -135,6 +135,7 @@ sudo nginx -t
 
 # Restart Nginx
 sudo systemctl restart nginx
+pm2 restart all
 ```
 
 ## Step 6: Verify the Deployment
